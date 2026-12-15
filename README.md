@@ -1,7 +1,7 @@
 # Data and code: antibiotic resistance genes in airborne particulate matter (scoping review)
 
 Data and analysis code for the article *Distribution of antibiotic resistance genes in airborne particulate matter: a scoping review* (Vargas, Parra, Cuesta Astroz, Múnera Porras).
-Archived version (DOI): [add Zenodo DOI]
+Archived version (DOI): https://doi.org/10.5281/zenodo.25218851
 
 ## Files
 
